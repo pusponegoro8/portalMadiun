@@ -1,0 +1,21 @@
+{
+  "name": "Sistem Informasi Pemerintah Kota Madiun",
+  "short_name": "Pemkot Madiun",
+  "description": "Portal resmi layanan publik Kota Madiun",
+  "start_url": "/sistem-informasi-kabupaten/",
+  "display": "standalone",
+  "background_color": "#1e3a8a",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192/1e3a8a/ffffff?text=PM",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://via.placeholder.com/512/1e3a8a/ffffff?text=PM",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
